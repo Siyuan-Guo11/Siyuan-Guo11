@@ -47,10 +47,13 @@ A team project demonstrating the Publish-Subscribe architectural pattern.
 - Used a max-heap to rank eligible courses.
 
 ### [Fraud & Risk Detection System](https://github.com/Siyuan-Guo11/SDSU2025-SE305)
-**Python | Software Engineering**
+**Python | Django | Pandas | Scikit-learn**
 
-- Implemented validation logic for user-submitted information.
-- Checked submitted data against database records.
+A team-based software engineering project exploring machine learning for financial fraud detection.
+
+- The application supports CSV file uploads and data previews.
+- The classification workflow combines customer and transaction data for feature engineering.
+- A logistic regression model classifies transactions and evaluates prediction accuracy.
 
 ### Numerical Interpolation Analysis
 **Python | NumPy | Numerical Analysis**
